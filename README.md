@@ -1,4 +1,12 @@
-PS C:\Users\user\Desktop\10x\S02-Cafe> node cafe.js
+## გაშვება
+
+```
+node cafe.js
+```
+
+## შედეგი
+
+```
 Corner Cafe is open
 
 Customer: mariami
@@ -39,8 +47,10 @@ Paid:      true
 
 Order: 1 x americano
 
+
 string number
-PS C:\Users\user\Desktop\10x\S02-Cafe> 
+
+```
 
 string number
 PS C:\Users\user\Desktop\10x\S02-Cafe> 
