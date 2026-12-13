@@ -1,12 +1,6 @@
-## გაშვება
-
 ```
 node cafe.js
-```
 
-## შედეგი
-
-```
 Corner Cafe is open
 
 Customer: mariami
