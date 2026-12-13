@@ -1,4 +1,3 @@
-## node cafe.js
 PS C:\Users\user\Desktop\10x\S02-Cafe> node cafe.js
 Corner Cafe is open
 
