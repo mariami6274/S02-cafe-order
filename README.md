@@ -47,10 +47,6 @@ Paid:      true
 
 Order: 1 x americano
 
-
 string number
 
 ```
-
-string number
-PS C:\Users\user\Desktop\10x\S02-Cafe> 
